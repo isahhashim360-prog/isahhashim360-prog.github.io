@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isah Hashim Bisallah | Cybersecurity and Compliance</title>
+<meta name="description" content="Portfolio of Isah Hashim Bisallah: Criminology and Security Studies graduate working in cybersecurity QA, compliance and case-file management in Abuja, Nigeria.">
+<meta name="theme-color" content="#101c2c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Isah Hashim Bisallah | Cybersecurity and Compliance">
+<meta property="og:description" content="Cybersecurity quality assurance, compliance and security research in Abuja, Nigeria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f5f4ef;
+    --panel: #fffefa;
+    --ink: #172538;
+    --muted: #647184;
+    --line: #dedfd9;
+    --accent: #16786f;
+    --accent-dark: #105e57;
+    --accent-ink: #ffffff;
+    --navy: #101c2c;
+    --navy-soft: #1b2b40;
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-dark); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+  }
+  .wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(245, 244, 239, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap {
+    min-height: 4.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand { font-family: var(--display); font-weight: 700; font-size: 1rem; text-decoration: none; color: var(--ink); letter-spacing: -0.02em; }
+  nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; margin: 0; padding: 0; }
+  nav a { font-family: var(--display); font-weight: 500; font-size: 0.88rem; color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent-dark); }
+  .hero {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(15rem, 0.8fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5.5rem);
+    padding: clamp(4rem, 10vw, 7.5rem) 0;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    width: 24rem;
+    height: 24rem;
+    top: 1rem;
+    right: -14rem;
+    border: 1px solid rgba(22, 120, 111, 0.18);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2.5rem rgba(22, 120, 111, 0.035), 0 0 0 5rem rgba(22, 120, 111, 0.025);
+    pointer-events: none;
+  }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin: 0 0 1.4rem;
+    color: var(--accent-dark);
+    font-family: var(--display);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .eyebrow::before { content: ""; width: 1.7rem; height: 2px; background: var(--accent); }
+  .hero h1 {
+    max-width: 14ch;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(3rem, 7vw, 5.7rem);
+    line-height: 0.99;
+    letter-spacing: -0.055em;
+    margin: 0 0 1.2rem;
+  }
+  .role { font-family: var(--display); font-weight: 500; font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--accent-dark); margin: 0 0 1.5rem; }
+  .summary { max-width: 39rem; color: var(--muted); font-size: 1.13rem; margin: 0 0 2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.9rem;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 0.93rem;
+    padding: 0.65rem 1.1rem;
+    border-radius: 5px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+  }
+  .btn.ghost { background: transparent; color: var(--accent-dark); }
+  .btn:hover { background: var(--accent-dark); color: white; transform: translateY(-1px); }
+  .btn.ghost:hover { color: white; }
+  .profile-card {
+    position: relative;
+    z-index: 1;
+    padding: 1.7rem;
+    color: #f8f7f2;
+    background: var(--navy);
+    border-radius: 10px;
+    box-shadow: 0 22px 50px rgba(16, 28, 44, 0.13);
+  }
+  .profile-card .card-label { margin: 0 0 1.4rem; color: #aab8c5; font-family: var(--display); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+  .profile-card dl { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 0; }
+  .profile-card dt { color: #aab8c5; font-family: var(--display); font-size: 0.8rem; }
+  .profile-card dd { margin: 0.15rem 0 0; font-size: 1rem; }
+  .profile-card .availability { display: flex; align-items: center; gap: 0.55rem; margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.16); color: #d3e8df; font-family: var(--display); font-size: 0.82rem; }
+  .availability::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #65c79b; box-shadow: 0 0 0 4px rgba(101,199,155,0.14); }
+  section { padding: clamp(3rem, 7vw, 5rem) 0; border-top: 1px solid var(--line); scroll-margin-top: 5rem; }
+  .section-heading { display: grid; grid-template-columns: minmax(8rem, 0.7fr) 1.3fr; gap: 2rem; margin-bottom: 2.2rem; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.45rem); letter-spacing: -0.04em; line-height: 1.1; margin: 0; }
+  h3 { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin: 0; }
+  p { margin: 0 0 1rem; max-width: 43rem; }
+  .muted { color: var(--muted); }
+  .about-copy { max-width: 43rem; }
+  .about-copy p:last-child { margin-bottom: 0; }
+  .timeline { list-style: none; margin: 0 0 0 0.55rem; padding: 0 0 0 1.8rem; border-left: 1px solid #c9d1cc; }
+  .timeline > li { position: relative; margin: 0 0 1rem; }
+  .timeline > li::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.8rem - 6px);
+    top: 1.55rem;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--bg);
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 7px; padding: 1.25rem 1.4rem; }
+  details[open] { box-shadow: 0 8px 22px rgba(23, 37, 56, 0.04); }
+  summary { position: relative; cursor: pointer; list-style: none; padding-right: 5rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary .where { display: block; color: var(--muted); font-size: 0.96rem; margin-top: 0.3rem; }
+  summary .when { display: inline-block; font-family: var(--display); font-size: 0.83rem; font-weight: 600; color: var(--accent-dark); margin-top: 0.5rem; }
+  summary::after { content: "Details +"; position: absolute; top: 0.1rem; right: 0; font-family: var(--display); font-size: 0.78rem; font-weight: 600; color: var(--accent-dark); }
+  details[open] summary::after { content: "Close −"; }
+  details ul { margin: 1.2rem 0 0; padding: 1.1rem 0 0 1.2rem; border-top: 1px solid var(--line); }
+  details li { margin-bottom: 0.45rem; max-width: 45rem; color: var(--muted); }
+  .skills { display: grid; gap: 0.85rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .skill { background: var(--panel); border: 1px solid var(--line); border-radius: 7px; padding: 1.2rem; }
+  .skill h3 { font-size: 1rem; }
+  .skill p { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
+  .education-list { display: grid; grid-template-columns: minmax(12rem, 0.75fr) 1.25fr; column-gap: 2rem; row-gap: 1rem; max-width: 52rem; }
+  .education-list dt { font-family: var(--display); font-size: 0.96rem; font-weight: 700; }
+  .education-list dd { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .contact-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2rem; padding: clamp(1.5rem, 4vw, 2.5rem); background: var(--navy); color: #f8f7f2; border-radius: 9px; }
+  .contact-card h2 { margin-bottom: 0.7rem; }
+  .contact-card p { color: #c1ccd6; }
+  .contact-card a { color: #8bd1c2; }
+  .contact-card .btn.ghost { color: #f8f7f2; border-color: rgba(255,255,255,0.45); white-space: nowrap; }
+  .contact-card .btn.ghost:hover { background: var(--accent); border-color: var(--accent); }
+  #copy-status { display: block; min-height: 1.5rem; margin-top: 0.4rem; color: #d3e8df; font-size: 0.88rem; }
+  footer { padding: 2rem 0 2.5rem; color: var(--muted); font-family: var(--display); font-size: 0.82rem; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: 2rem; }
+    .profile-card { max-width: 32rem; }
+    .section-heading { grid-template-columns: 1fr; gap: 0.8rem; }
+    .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 1.1rem; }
+    .nav .wrap { padding-top: 0.8rem; padding-bottom: 0.8rem; }
+    nav ul { gap: 0.2rem 0.8rem; }
+    nav a { font-size: 0.8rem; }
+    .hero { padding: 3.8rem 0; }
+    .skills { grid-template-columns: 1fr; }
+    .education-list { grid-template-columns: 1fr; row-gap: 0.15rem; }
+    .education-list dd { margin-bottom: 0.8rem; }
+    .contact-card { grid-template-columns: 1fr; gap: 1rem; }
+    .timeline { padding-left: 1.2rem; }
+    .timeline > li::before { left: calc(-1.2rem - 6px); }
+    details { padding: 1rem; }
+    summary { padding-right: 0; }
+    summary::after { position: static; display: block; margin-top: 0.4rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Isah Hashim Bisallah</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero" id="hero">
+      <div>
+        <p class="eyebrow">Security · assurance · compliance</p>
+        <h1>Isah Hashim Bisallah</h1>
+        <p class="role">Cybersecurity and compliance · Abuja, Nigeria</p>
+        <p class="summary">
+          I bring a criminology and security background to cybersecurity quality assurance, compliance and research.
+          I value careful, detail-oriented work—and clear reporting people can act on.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">View experience</a>
+        </div>
+      </div>
+      <aside class="profile-card" aria-label="Profile highlights">
+        <p class="card-label">Profile at a glance</p>
+        <dl>
+          <div><dt>Focus</dt><dd>Cybersecurity QA &amp; compliance</dd></div>
+          <div><dt>Education</dt><dd>B.Sc. Criminology &amp; Security Studies</dd></div>
+          <div><dt>Languages</dt><dd>English · Hausa · Spanish</dd></div>
+          <div><dt>Based in</dt><dd>Abuja, Nigeria</dd></div>
+        </dl>
+        <div class="availability">Open to opportunities</div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="section-heading"><h2>About</h2>
+        <div class="about-copy">
+          <p>
+            My background is criminology and security, and my hands-on work is in cybersecurity QA and compliance.
+            That mix means I look at a system the way an investigator would: what is the evidence, who has access, and what happens when something goes wrong.
+          </p>
+          <p>
+            I am currently a Quality Assurance and Cybersecurity intern at Cybernovr Limited, working on a project for the Nigerian Communications Commission.
+            I speak English and Hausa natively, and Spanish at an advanced level.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-heading"><h2>Experience</h2><p class="muted">Practical experience across cybersecurity quality assurance, public-sector compliance and IT support.</p></div>
+      <ol class="timeline">
+
+        <li>
+          <details open>
+            <summary>
+              <h3>Quality Assurance / Cybersecurity Intern</h3>
+              <span class="where">Cybernovr Limited, for the Nigerian Communications Commission (NCC), Abuja</span>
+              <span class="when">Jul 2026 to present</span>
+            </summary>
+            <ul>
+              <li>Test cybersecurity and compliance platforms built for an NCC project.</li>
+              <li>Review application workflows, assessments, user roles, permissions, forms and reporting features for functionality and consistency.</li>
+              <li>Find, document and report bugs, inconsistencies and recommended improvements to the project team.</li>
+              <li>Turn stakeholder feedback from NCC meetings into actionable QA tasks, tracked in ClickUp.</li>
+              <li>Retest changes to confirm issues are fixed and requested improvements are in place.</li>
+              <li>Review compliance workflows, including evidence requirements, remediation tasks, audit logs and reporting.</li>
+            </ul>
+          </details>
+        </li>
+
+        <li>
+          <details>
+            <summary>
+              <h3>Intern</h3>
+              <span class="where">Code of Conduct Bureau, Maitama, Abuja</span>
+              <span class="when">Aug 2025 to Sep 2025</span>
+            </summary>
+            <ul>
+              <li>Supported the daily work of a federal agency that enforces public service ethics and asset-declaration rules.</li>
+              <li>Organised and looked after case files, making sure confidential material was handled properly and nothing went missing.</li>
+              <li>Helped prepare internal reports and paperwork for disciplinary and compliance cases.</li>
+              <li>Sat in on investigative and disciplinary proceedings and saw how due process and evidence handling work in practice.</li>
+            </ul>
+          </details>
+        </li>
+
+        <li>
+          <details>
+            <summary>
+              <h3>IT Intern</h3>
+              <span class="where">Gulf Tech Systems Ltd, Wuse, Abuja</span>
+              <span class="when">May 2024 to Sep 2024</span>
+            </summary>
+            <ul>
+              <li>First point of contact when office computers, software or the network failed. Diagnosed problems and got people back to work.</li>
+              <li>Helped set up networks and maintain machines, which gave me a practical feel for how systems stay secure and how they fail.</li>
+            </ul>
+          </details>
+        </li>
+
+      </ol>
+    </section>
+
+    <section id="skills">
+      <div class="section-heading"><h2>Capabilities</h2><p class="muted">A careful, evidence-led approach to testing, compliance and communication.</p></div>
+      <div class="skills">
+        <div class="skill"><h3>QA and testing</h3><p>Workflow, role and permission testing; clear bug reports; retesting fixes.</p></div>
+        <div class="skill"><h3>Compliance workflows</h3><p>Assessments, evidence requirements, remediation tasks, audit logs and reporting.</p></div>
+        <div class="skill"><h3>Handling sensitive records</h3><p>Keeping confidential case files organised, complete and secure.</p></div>
+        <div class="skill"><h3>Research and investigation</h3><p>Gathering information methodically and turning scattered facts into a coherent picture.</p></div>
+        <div class="skill"><h3>Writing and communication</h3><p>Clear reports and correspondence, and plain explanations in person.</p></div>
+        <div class="skill"><h3>Tools</h3><p>ClickUp, Microsoft Word, Excel and PowerPoint, basic networking and IT support.</p></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-heading"><h2>Education &amp; credentials</h2><p class="muted">Academic foundations and continued learning in security.</p></div>
+      <dl class="education-list">
+        <dt>B.Sc. Criminology and Security Studies, Philomath University</dt>
+        <dd class="muted">2023 to 2026. Coursework: criminal justice systems, security management, intelligence and investigation.</dd>
+        <dt>Cybersecurity Fundamentals, Cyber Shield Academy</dt>
+        <dd class="muted">2026. Digital threat analysis, network security and ethical responsibility in cyber environments.</dd>
+        <dt>JUPEB Programme, Veritas University</dt>
+        <dd class="muted">2022 to 2023.</dd>
+        <dt>IGCSE and High School Diploma, International School of Havana, Cuba</dt>
+        <dd class="muted">2019 to 2022.</dd>
+        <dt>Languages</dt>
+        <dd class="muted">English (native), Hausa (native), Spanish (advanced).</dd>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <div class="contact-card">
+        <div>
+          <h2>Let’s connect</h2>
+          <p>I am open to internships, graduate roles and projects in cybersecurity, compliance and security research.</p>
+          <p>
+            Email: <a href="mailto:isahhashim360@gmail.com">isahhashim360@gmail.com</a><br>
+            Phone: <a href="tel:+2347038123755">0703 812 3755</a><br>
+            Abuja, Nigeria
+          </p>
+          <span id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <button class="btn ghost" id="copy" type="button">Copy email address</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="year">2026</span> Isah Hashim Bisallah</div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  document.getElementById("copy").addEventListener("click", function () {
+    var status = document.getElementById("copy-status");
+    var email = "isahhashim360@gmail.com";
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(email).then(
+        function () { status.textContent = " Email copied."; },
+        function () { status.textContent = " Copy failed. Use " + email; }
+      );
+    } else {
+      status.textContent = " Copy is not supported here. Use " + email;
+    }
+  });
+</script>
+</body>
+</html>
